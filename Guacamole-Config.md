@@ -39,3 +39,6 @@ where `$HOST` is either your local development machine or your production Guacam
 That last line `openid-some-dummy=nothing` prevents some other k8s config from being appended to the second to last line, `openid-client-id`.
 #### the openid library
 This is added using a persistent volume mount. The k8s _host_ currently must have the guacamole openid jar located in `/mnt/guaclib/extensions`. The library itself can be found and downloaded at http://guacamole.apache.org/releases/1.1.0/.
+
+### Frontend Peculiarities
+There is a known issue where using Guacamole viewer in an iframe causes loss of focus on the iframe. There is logic to get around this within the Guacamole `IFrame` instance, using a React `ref`.
