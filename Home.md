@@ -1,1 +1,1 @@
-Welcome to the cie_platform wiki!
+Welcome to the [Coding in English](https://www.codinginenglish.com) wiki!
