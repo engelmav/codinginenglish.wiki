@@ -1,4 +1,4 @@
-# Developing locally with Kubernetes
+# Kubernetes Development Setup
 
 Get token for dashboard.
 ```
@@ -17,14 +17,13 @@ $ docker build ./frontend/ -t vengelmann/cie-frontend
 $ docker push vengelmann/cie-frontend
 ```
 
-# Frontend Developer Notes
+# Frontend Development Setup
 To setup for frontend development, run the below in your command line:
 ```bash
 git pull https://github.com/engelmav/cie_platform.git && \
-    cd cie_platform/frontend
+    cd cie_platform/frontend && \
     npm install
 ```
-
 ## styleguidist
 We use styleguidist for component-driven design. If you've run the setup steps above, you can run
 ```bash
