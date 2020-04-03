@@ -1,1 +1,1 @@
-Welcome to the [Coding in English](https://www.codinginenglish.com) wiki!
+Welcome to the Coding in English wiki! Please refer to the sidebar for pages that can get you started.
