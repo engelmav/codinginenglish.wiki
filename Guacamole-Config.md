@@ -35,7 +35,7 @@ openid-redirect-uri=http://$HOST:8080/guacamole
 openid-client-id=$CLIENT_ID
 openid-some-dummy=nothing
 ```
-where `$HOST` is either your local development machine or your production Guacamole endpoint.
+where `$HOST` is either your local development machine or your production Guacamole endpoint, and $CLIENT_ID resides in [the CIE Auth0 application settings](https://manage.auth0.com/dashboard/us/dev-nougy3g5/).
 That last line `openid-some-dummy=nothing` prevents some other k8s config from being appended to the second to last line, `openid-client-id`.
 #### the openid library
 This is added using a persistent volume mount. The k8s _host_ currently must have the guacamole openid jar located in `/mnt/guaclib/extensions`. The library itself can be found and downloaded at http://guacamole.apache.org/releases/1.1.0/.
