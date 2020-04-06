@@ -12,3 +12,9 @@ kubectl create secret generic regcred \
   --from-file=.dockerconfigjson=/home/<your user>/.docker/config.json \
   --type=kubernetes.io/dockerconfigjson
 ```
+
+# Deploying/updating images
+
+ ```bash
+docker build -t <repo>/cie-api:latest && docker push vengelmann/cie-api
+```
