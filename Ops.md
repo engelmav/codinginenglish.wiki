@@ -5,3 +5,10 @@ Download the DO k8s config file. If you are using this in conjunction with a loc
 ```bash
 echo export KUBECONFIG=<your config file>:<cie config file> >> ~/.bashrc
 ```
+
+Set up config for private repo cie-api
+```bash
+kubectl create secret generic regcred \
+  --from-file=.dockerconfigjson=/home/<your user>/.docker/config.json \
+  --type=kubernetes.io/dockerconfigjson
+```
