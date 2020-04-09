@@ -18,3 +18,20 @@ kubectl create secret generic regcred \
  ```bash
 docker build -t <repo>/cie-api:latest && docker push vengelmann/cie-api
 ```
+# k8s Loadbalancer, Ingress, TLS
+
+https://www.digitalocean.com/community/questions/cert-manager-does-not-issue-a-certificate
+
+Install cert-manager
+```bash
+kubectl create namespace cert-manager
+kubectl apply k8s/cert-manager-digitalocean/cert-manager.yaml
+
+Create an Ingress
+```bash
+kubectl apply k8s/ingress-nginx/mandatory.yaml
+```
+Create an ingress resource (to be parameterized in node) - be sure to change cert to prod or stg depending on environment
+```bash
+kubectl apply k8s/cie-ingress.yaml
+```
