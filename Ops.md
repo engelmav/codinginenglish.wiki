@@ -38,3 +38,8 @@ Create an ingress resource (to be parameterized in node) - be sure to change cer
 ```bash
 kubectl apply k8s/cie-ingress[-prod].yaml
 ```
+
+Verify cert:
+```
+k get certificate.cert-manager.io --all-namespaces
+```
