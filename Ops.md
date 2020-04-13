@@ -43,3 +43,9 @@ Verify cert:
 ```
 k get certificate.cert-manager.io --all-namespaces
 ```
+
+# Deploy Guacamole (remote desktop)
+```
+k apply -f cie-deploy-guac[-prod].yaml 
+```
+Note: append `-prod` if deploying to prod. https://github.com/engelmav/codinginenglish/issues/17
