@@ -1,3 +1,10 @@
+# install
+
+when pointed to the DO cluster,
+```
+helm install rocketchat stable/rocketchat --set mongodb.mongodbPassword=<password>,mongodb.mongodbRootPassword=<password>
+```
+
 # enabe auth0
 
 In settings, search for `oauth`
