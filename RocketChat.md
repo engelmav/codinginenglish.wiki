@@ -1,4 +1,17 @@
-```bash
-meteor build --server http://localhost:3000 --directory $PWD/bundle
-ROOT_URL=http://localhost:3000 MONGO_URL=mongodb://db:27017/meteor node main.
-```
+# enabe auth0
+
+In settings, search for `oauth`
+
+Enabled = Yes
+URL = https://ACCOUNTNAME.auth0.com/
+Token Path = oauth/token
+Identity Path = userinfo
+Authorize Path = authorize
+Token Sent Via = Payload
+Login Style = Popup
+Scope = openid profile email
+
+My settings:
+Username field = nickname
+Name field = name
+Avatar field = picture
