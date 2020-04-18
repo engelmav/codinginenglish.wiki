@@ -60,3 +60,6 @@ kubectl create secret generic cie-db-user-creds \
       --from-literal=MYSQL_PASSWORD=<your cie instance app passwd here>
       --from-literal=MYSQL_ROOT_PASSWORD=<your cie instance root db passwd>
 ```
+After setting up the secrets, you can pipe this into the running mysql pod:
+```sql
+CREATE USER 'appuser'@'%' IDENTIFIED BY '<myswql app passwd here';
