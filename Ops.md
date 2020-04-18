@@ -49,3 +49,13 @@ k get certificate.cert-manager.io --all-namespaces
 k apply -f cie-deploy-guac[-prod].yaml 
 ```
 Note: append `-prod` if deploying to prod. https://github.com/engelmav/codinginenglish/issues/17
+
+# cie database
+```
+k apply -f cie-deploy-db[-prod].yaml
+```
+```
+kubectl create secret generic mariadb-user-creds \
+      --from-literal=MYSQL_USER=appuser\
+      --from-literal=MYSQL_PASSWORD=<your cie instance app password here>
+```
