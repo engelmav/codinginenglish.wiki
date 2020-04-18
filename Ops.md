@@ -50,12 +50,13 @@ k apply -f cie-deploy-guac[-prod].yaml
 ```
 Note: append `-prod` if deploying to prod. https://github.com/engelmav/codinginenglish/issues/17
 
-# cie database
+# Database Setup
 ```
 k apply -f cie-deploy-db[-prod].yaml
 ```
 ```
 kubectl create secret generic cie-db-user-creds \
       --from-literal=MYSQL_USER=appuser\
-      --from-literal=MYSQL_PASSWORD=<your cie instance app password here>
+      --from-literal=MYSQL_PASSWORD=<your cie instance app passwd here>
+      --from-literal=MYSQL_ROOT_PASSWORD=<your cie instance root db passwd>
 ```
