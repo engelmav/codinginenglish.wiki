@@ -51,15 +51,18 @@ k apply -f cie-deploy-guac[-prod].yaml
 Note: append `-prod` if deploying to prod. https://github.com/engelmav/codinginenglish/issues/17
 
 # Database Setup
-```
-k apply -f cie-deploy-db[-prod].yaml
-```
+1. Setup Secrets
 ```
 kubectl create secret generic cie-db-user-creds \
       --from-literal=MYSQL_USER=appuser\
       --from-literal=MYSQL_PASSWORD=<your cie instance app passwd here>
       --from-literal=MYSQL_ROOT_PASSWORD=<your cie instance root db passwd>
 ```
+2. Deploy MySQL
+```
+k apply -f cie-deploy-db[-prod].yaml
+```
+3. Set up permissions and schema
 After setting up the secrets, you can pipe this into the running mysql pod:
 ```
 k exec -i <mysql-pod> -- mysql -uroot -p<mysql root password> << END
