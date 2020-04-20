@@ -54,8 +54,8 @@ Note: append `-prod` if deploying to prod. https://github.com/engelmav/codingine
 1. Setup Secrets
 ```
 kubectl create secret generic cie-db-user-creds \
-      --from-literal=MYSQL_USER=appuser\
-      --from-literal=MYSQL_PASSWORD=<your cie instance app passwd here>
+      --from-literal=MYSQL_USER=appuser \
+      --from-literal=MYSQL_PASSWORD=<your cie instance app passwd here> \
       --from-literal=MYSQL_ROOT_PASSWORD=<your cie instance root db passwd>
 ```
 2. Deploy MySQL
