@@ -72,3 +72,8 @@ And the CIE database schema,
 ```
 k exec -i <mysql-pod> -- mysql -uroot -p<mysql root password> < codinginenglish/api/database/schema.sql
 ```
+# Database Backup
+```
+k exec -it <cie-db-pod-name> -- mysqldump cie -uroot -p > $YOUR_DIR/cie-data-dump
+```
+where `$YOUR_DIR` is wherever you want to store it.
