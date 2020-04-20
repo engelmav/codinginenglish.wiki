@@ -66,8 +66,13 @@ k apply -f cie-deploy-db[-prod].yaml
 After setting up the secrets, you can pipe this into the running mysql pod:
 ```
 k exec -i <mysql-pod> -- mysql -uroot -p<mysql root password> << END
-    CREATE USER 'appuser'@'%' IDENTIFIED BY '<mysql app passwd here>';
+    CREATE USER 'appuser'@'<host>' IDENTIFIED BY '<mysql app passwd here>';
+    GRANT SELECT ON cie TO 'appuser'@'<host>';
+    GRANT INSERT ON cie TO 'appuser'@'<host>';
+END
 ```
+where `<host>` is the pod accessing the database.
+ 
 And the CIE database schema,
 ```
 k exec -i <mysql-pod> -- mysql -uroot -p<mysql root password> < codinginenglish/api/database/schema.sql
