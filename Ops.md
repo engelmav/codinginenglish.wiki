@@ -86,6 +86,11 @@ kubectl create secret generic cie-db-guac-creds \
       --from-literal=MYSQL_USER=guacamole_user \
       --from-literal=MYSQL_PASSWORD=<your guac instance passwd here>
 ```
+According to the Guacamole docs here, you can generate the guac init sql like this, which is what I did to kick off the first CIE platform install:
+```
+docker run --rm guacamole/guacamole /opt/guacamole/bin/initdb.sh --mysql > initdb.sql
+```
+The output that produces may change faster than this documentation, so I'm leaving an initdb.sql script in the `guac/` directory.
 
 # Database Backup
 ```
