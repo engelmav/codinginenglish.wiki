@@ -78,6 +78,7 @@ k exec -i <mysql-pod> -- mysql -uroot -p<mysql root password> < codinginenglish/
 ```
 
 ## Guacamole database
+The below is derived from (original apache guacamole docs)[https://github.com/apache/guacamole-client/blob/master/guacamole-docker/README.md#deploying-guacamole-with-mysql-authentication].
 Create secret for database:
 ```
 kubectl create secret generic cie-db-guac-creds \
