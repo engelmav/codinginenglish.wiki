@@ -76,6 +76,16 @@ And the CIE database schema,
 ```
 k exec -i <mysql-pod> -- mysql -uroot -p<mysql root password> < codinginenglish/api/database/schema.sql
 ```
+
+## Guacamole database
+Create secret for database:
+```
+kubectl create secret generic cie-db-guac-creds \
+      --from-literal=MYSQL_USER=guacamole_user \
+      --from-literal=MYSQL_PASSWORD=<your guac instance passwd here> \
+      --from-literal=MYSQL_ROOT_PASSWORD=<your cie instance root db passwd>
+```
+
 # Database Backup
 ```
 k exec -it <cie-db-pod-name> -- mysqldump --databases cie -uroot -p > $YOUR_DIR/cie-data-dump
