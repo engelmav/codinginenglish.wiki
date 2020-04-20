@@ -74,6 +74,6 @@ k exec -i <mysql-pod> -- mysql -uroot -p<mysql root password> < codinginenglish/
 ```
 # Database Backup
 ```
-k exec -it <cie-db-pod-name> -- mysqldump cie -uroot -p > $YOUR_DIR/cie-data-dump
+k exec -it <cie-db-pod-name> -- mysqldump --databases cie -uroot -p > $YOUR_DIR/cie-data-dump
 ```
 where `$YOUR_DIR` is wherever you want to store it.
