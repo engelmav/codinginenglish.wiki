@@ -89,6 +89,6 @@ kubectl create secret generic cie-db-guac-creds \
 
 # Database Backup
 ```
-k exec -it <cie-db-pod-name> -- mysqldump --databases cie -uroot -p > $YOUR_DIR/cie-data-dump
+k exec -it <cie-db-pod-name> -- mysqldump --databases cie guacamole_db -uroot -p > $YOUR_DIR/cie-data-dump
 ```
 where `$YOUR_DIR` is wherever you want to store it.
