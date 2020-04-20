@@ -80,17 +80,31 @@ k exec -i <mysql-pod> -- mysql -uroot -p<mysql root password> < codinginenglish/
 ## Guacamole database
 The below is derived from original [apache guacamole docs](https://github.com/apache/guacamole-client/blob/master/guacamole-docker/README.md#deploying-guacamole-with-mysql-authentication).
 
-Create secret for database:
+1. Create secret for database
 ```
 kubectl create secret generic cie-db-guac-creds \
       --from-literal=MYSQL_USER=guacamole_user \
       --from-literal=MYSQL_PASSWORD=<your guac instance passwd here>
 ```
+2. Get or generate the Guacamole schema initialization script
 According to the Guacamole docs here, you can generate the guac init sql like this, which is what I did to kick off the first CIE platform install:
 ```
 docker run --rm guacamole/guacamole /opt/guacamole/bin/initdb.sh --mysql > initdb.sql
 ```
+3. Add this schema to the existing `cie` mysql database.
+```
+k exec -i <mysql-pod> -- mysql -uroot -p<mysql root password> < $YOUR_DIR/initdb.sql
+```
 The output that produces may change faster than this documentation, so I'm leaving an initdb.sql script in the `guac/` directory.
+
+4. Add the Guacamole user
+
+```
+k exec -i <mysql-pod> -- mysql -uroot -p<mysql root password> << END
+    CREATE USER 'guacamole_user'<host>'%' IDENTIFIED BY '<your guacamole passwd';
+    GRANT SELECT,INSERT,UPDATE,DELETE ON cie TO 'appuser'@'<host>';
+END
+```
 
 # Database Backup
 ```
