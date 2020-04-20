@@ -82,8 +82,7 @@ Create secret for database:
 ```
 kubectl create secret generic cie-db-guac-creds \
       --from-literal=MYSQL_USER=guacamole_user \
-      --from-literal=MYSQL_PASSWORD=<your guac instance passwd here> \
-      --from-literal=MYSQL_ROOT_PASSWORD=<your cie instance root db passwd>
+      --from-literal=MYSQL_PASSWORD=<your guac instance passwd here>
 ```
 
 # Database Backup
