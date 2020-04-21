@@ -86,6 +86,8 @@ kubectl create secret generic cie-db-guac-creds \
       --from-literal=MYSQL_USER=guacamole_user \
       --from-literal=MYSQL_PASSWORD=<your guac instance passwd here>
 ```
+*NOTE:* retain this MYSQL_PASSWORD value in a safe place for use in step 4.
+
 2. Get or generate the Guacamole schema initialization script
 According to the Guacamole docs here, you can generate the guac init sql like this, which is what I did to kick off the first CIE platform install:
 ```
@@ -101,10 +103,11 @@ The output that produces may change faster than this documentation, so I'm leavi
 
 ```
 k exec -i <mysql-pod> -- mysql -uroot -p<mysql root password> << END
-    CREATE USER 'guacamole_user'<host>'%' IDENTIFIED BY '<your guacamole passwd';
-    GRANT SELECT,INSERT,UPDATE,DELETE ON cie TO 'appuser'@'<host>';
+    CREATE USER 'guacamole_user'@'<host>' IDENTIFIED BY '<your guacamole passwd';
+    GRANT SELECT,INSERT,UPDATE,DELETE ON guacamole_db.* TO 'guacamole_user'@'<host>';
 END
 ```
+*NOTE:* This must be the password you noted in step 1.
 
 # Database Backup
 ```
