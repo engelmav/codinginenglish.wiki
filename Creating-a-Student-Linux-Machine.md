@@ -27,9 +27,8 @@ $ qemu-system-x86_64 -drive file=$IMG,format=qcow2 \
     id=net0,\
     hostfwd=tcp::5555-:22,\              # ssh
     hostfwd=tcp::59010-:5901,\           # vnc
-    hostfwd=tcp::5990-:5990, \           # websockify
     hostfwd=tcp::8081-:8080 \            # guac
-    -enable-kvm                          # make it way faster, somehow.
+    -enable-kvm                          # make it way faster.
 ...
 ```
 where `$IMG` is the image file downloaded from the previous step.
