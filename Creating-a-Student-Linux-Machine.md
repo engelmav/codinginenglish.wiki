@@ -27,7 +27,6 @@ $ qemu-system-x86_64 -drive file=$IMG,format=qcow2 \
     id=net0,\
     hostfwd=tcp::5555-:22,\              # ssh
     hostfwd=tcp::59010-:5901,\           # vnc
-    hostfwd=tcp::8081-:8080 \            # guac
     -enable-kvm                          # make it way faster.
 ...
 ```
@@ -64,6 +63,18 @@ Change `PermitRootLogin prohibit-password` to `PermitRootLogin yes`
 
 ```
 $ sudo service ssh restart
+```
+
+## Reconfigure cloud-init
+
+From [this DigitalOcean article](https://www.digitalocean.com/community/tutorials/how-to-create-an-image-of-your-linux-environment-and-launch-it-on-digitalocean#step-1-%E2%80%94-installing-cloud-init-and-enabling-ssh),
+
+```
+cd /etc/cloud/cloud.cfg.d && sudo rm 50-curtin-networking.cfg
+sudo dpkg-reconfigure cloud-init # Config UI appears. Deselect "NoCloud", hit <ENTER>
+cd /etc/netplan
+sudo rm 50-cloud-init.yaml
+sudo cloud-init clean
 ```
 
 # XWindows (XFCE)
@@ -162,18 +173,7 @@ echo "export PATH=$PATH:$HOME/bin >> $HOME/.vnc/xstartup
 ```
 Then, go to File --> Preferences --> Settings.. and search for "keyboard.dispatch", and change to "keyCode".
 
-# DigitalOcean CloudInit
-```
-#cloud-config
-runcmd:
-  - [ systemctl, daemon-reload ]
-  - [ systemctl, enable, vncserver@1.service ]
-  - [ systemctl, start, --no-block, vncserver@1.service ]
-  - [ systemctl, enable, websockify@1.service ]
-  - [ systemctl, start, --no-block, websockify@1.service ]
-```
-
-# U[;pad DigitalOcean Image
+# Uplpad DigitalOcean Image
 
 https://cloud.digitalocean.com/images/custom_images?i=00a5e9
 
