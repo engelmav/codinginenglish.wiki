@@ -173,7 +173,7 @@ echo "export PATH=$PATH:$HOME/bin >> $HOME/.vnc/xstartup
 ```
 Then, go to File --> Preferences --> Settings.. and search for "keyboard.dispatch", and change to "keyCode".
 
-# Uplpad DigitalOcean Image
+# Upload DigitalOcean Image
 
 https://cloud.digitalocean.com/images/custom_images?i=00a5e9
 
