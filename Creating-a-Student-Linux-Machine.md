@@ -1,6 +1,8 @@
 # Prep your workstation to prepare the student Ubuntu image
 
-* makesure qemu is at 4.2 (might need to add repo deb http://cz.archive.ubuntu.com/ubuntu focal main universe)
+On your local dev machine,
+
+* make sure qemu is at 4.2 (might need to add repo deb http://cz.archive.ubuntu.com/ubuntu focal main universe)
 * install qemu-kvm 4.2
 
 # Get Ubuntu Cloud Image
