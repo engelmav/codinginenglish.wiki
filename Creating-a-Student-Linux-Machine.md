@@ -200,3 +200,24 @@ Create -> Droplet
 * At the top, click on Droplets
 * Add the droplets that you noted down on the step "note the auto-generated hostname(s)"
 
+# No Networking?
+
+If the droplet has no network access, verify that `/etc/netplan/50-cloud-init.yaml` contains the gateway and nameserver config, similar to this:
+
+```
+network:
+    version: 2
+    ethernets:
+        ens3:
+            addresses:
+            - <droplet's IP address>/20
+            gateway4: <droplet's gateway>
+            match:
+                macaddress: <droplet's mac address>
+            nameservers:
+                addresses:
+                - 67.207.67.3
+                - 67.207.67.2
+            mtu: 1500
+            set-name: ens3
+```
