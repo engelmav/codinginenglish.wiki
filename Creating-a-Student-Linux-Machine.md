@@ -221,3 +221,5 @@ network:
             mtu: 1500
             set-name: ens3
 ```
+Also make sure this `/etc/cloud/cloud.cfg.d/99-digitalocean.cfg` is present and contains a current config (verify with a DO-specific image).
+```
