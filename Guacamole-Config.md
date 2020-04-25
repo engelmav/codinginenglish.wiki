@@ -11,5 +11,11 @@ guacamole.properties is bundled with the docker image. within it are the open id
 
 there are two guacamole auth extensions also bundled. ORDER MATTERS! You want to keep openid extension loading BEFORE the mysql extension.
 
+prod: https://remote.codinginenglish.com
+
+# guac admin
+
+Used for permissioning. https://remote-admin.codinginenglish.com
+
 ### Frontend Peculiarities
 There is a known issue where using Guacamole viewer in an iframe causes loss of focus on the iframe. There is logic to get around this within the Guacamole `IFrame` instance, using a React `ref`.
