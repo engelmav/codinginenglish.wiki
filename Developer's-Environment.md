@@ -1,5 +1,10 @@
 # Kubernetes Development Setup
 
+If using microk8s, and you want to use kubectl,
+```
+microk8s.kubectl config view --raw > $HOME/.kube/microk8s.config
+```
+
 Get token for dashboard.
 ```
 $ sudo microk8s.kubectl -n kube-system describe secret $token
