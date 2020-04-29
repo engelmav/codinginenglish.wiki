@@ -5,6 +5,11 @@ If using microk8s, and you want to use kubectl,
 microk8s.kubectl config view --raw > $HOME/.kube/microk8s.config
 ```
 
+To enable load balancers in microk8s,
+```
+microk8s enable metallb
+```
+
 Get token for dashboard.
 ```
 $ sudo microk8s.kubectl -n kube-system describe secret $token
