@@ -43,9 +43,9 @@ docker run --rm guacamole/guacamole /opt/guacamole/bin/initdb.sh --mysql > initd
 ```
 3. Add this schema to the existing `cie` mysql database.
 ```
-k exec -i <mysql-pod> -- mysql -uroot -p<mysql root password> < $YOUR_DIR/initdb.sql
+k exec -i <mysql-pod> -- mysql -uroot -p<mysql root password> < $REPO/guac/initdb.sql
 ```
-The output that produces may change faster than this documentation, so I'm leaving an initdb.sql script in the `guac/` directory.
+The output that produces may change faster than this documentation, so I'm leaving an initdb.sql script in the `guac/` directory. `$REPO` is whatever path the `codinginenglish` repo directory resides in.
 
 4. Add the Guacamole user
 
