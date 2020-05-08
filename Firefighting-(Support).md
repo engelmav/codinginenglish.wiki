@@ -1,9 +1,16 @@
-# Multiple terminated k8s pods
+# Pods on nodes
 
-check node health,
+get nodes:
 ```
 kubectl get nodes
 ```
+
+Pods on nodes:
+```
+kubectl get pods --all-namespaces -o wide --field-selector spec.nodeName=<node>
+```
+
+# Multiple terminated k8s pods
 
 try deleting pods,
 
