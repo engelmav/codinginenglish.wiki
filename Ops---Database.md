@@ -15,7 +15,7 @@ After setting up the secrets, you can pipe this into the running mysql pod:
 ```
 k exec -i <mysql-pod> -- mysql -uroot -p<mysql root password> << END
     CREATE USER 'appuser'@'<host>' IDENTIFIED BY '<mysql app passwd here>';
-    GRANT SELECT,INSERT,UPDATE,DELETE ON cie TO 'appuser'@'<host>';
+    GRANT SELECT,INSERT,UPDATE,DELETE ON cie.* TO 'appuser'@'<host>';
 END
 ```
 where `<host>` is the pod accessing the database.
