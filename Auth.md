@@ -1,0 +1,1 @@
+We use a Custom Domain in Auth0 to avoid the third party cookie issue with Safari. This is reflected in an additional CNAME in Gandi.
