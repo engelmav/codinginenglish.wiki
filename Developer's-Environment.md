@@ -40,3 +40,8 @@ We use styleguidist for component-driven design. If you've run the setup steps a
 npx styleguidist server
 ```
 to start styleguidist.
+
+# Infra Dependencies
+## Redis
+
+See [redis docs](https://github.com/engelmav/codinginenglish/wiki/Backend-App#dev-environment).
