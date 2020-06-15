@@ -12,6 +12,8 @@ via helm. https://bitnami.com/stack/redis/helm
 
 # Dev environment
 
+## Redis
+
 A local Kind/microk8s install will require you to create PersistentVolumes. To do so, run:
 
 ```
@@ -24,4 +26,8 @@ Get or set redis password. Add to secrets for use with the api component (to be 
 ```
 kubectl get secret --namespace default cie-redis -o jsonpath="{.data.redis-password}" | base64 --decode
 ```
+
+## MySQL
+
+See [database setup instructions](https://github.com/engelmav/codinginenglish/wiki/Ops---Database#database-setup).
 
