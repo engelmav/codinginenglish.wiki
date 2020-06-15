@@ -26,7 +26,7 @@ This config includes a MetalLB entry. Tweak the local IP if it doesn't fit, or u
 kubectl port-forward --namespace default svc/cie-redis-headless 6379:6379
 ```
 
-Get or set redis password. Add to secrets for use with the api component (to be deployed next).
+Get or set redis password. Add to secrets for use with the api component.
 ```
 kubectl get secret --namespace default cie-redis -o jsonpath="{.data.redis-password}" | base64 --decode
 ```
