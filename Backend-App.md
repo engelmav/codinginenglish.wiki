@@ -10,6 +10,10 @@ Deploy via kubectl:
 
 via helm. https://bitnami.com/stack/redis/helm
 
+```
+helm install cie-redis bitnami/redis
+```
+
 # Dev environment
 
 ## Redis
