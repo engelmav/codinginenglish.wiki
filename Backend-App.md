@@ -20,7 +20,11 @@ A local Kind/microk8s install will require you to create PersistentVolumes. To d
 kubectl apply -f $THIS_REPO/k8s/cie-redis-dev.yaml
 ```
 
-This will also require MetalLB for the LoadBalancer. Tweak the local IP if it doesn't fit.
+This config includes a MetalLB entry. Tweak the local IP if it doesn't fit, or use a port forward:
+
+```
+kubectl port-forward --namespace default svc/cie-redis-headless 6379:6379
+```
 
 Get or set redis password. Add to secrets for use with the api component (to be deployed next).
 ```
