@@ -1,15 +1,16 @@
-# k8s config highlights
-## deploy
-Setup in k8s as follows,
+# Deploy in CIE
+
+To deploy, run
+
 ```bash
-kubectl apply -f k8s/cie-deploy-guac.yaml
+k apply -f cie-deploy-guac[-prod].yaml 
 ```
 
-# Deploy Guacamole (remote desktop)
+Note: append `-prod` if deploying to prod. https://github.com/engelmav/codinginenglish/issues/17
 
-Set up the Guacamole file.
+# Authentication Config
 
-*WARNING*: Do not commit to git without encryption.
+For authentication, we use OIDC config.
 
 ```
 openid-authorization-endpoint=https://dev-nougy3g5.auth0.com/authorize
@@ -25,24 +26,20 @@ mysql-password=$GUAC_DB_PASSWD
 
 where `$GUAC_DB_PASSWD` is defined in the Guacamole Database section of this guide.
 
-```
-k apply -f cie-deploy-guac[-prod].yaml 
-```
 
-Note: append `-prod` if deploying to prod. https://github.com/engelmav/codinginenglish/issues/17
-
-## guac config
 We're using Auth0 to keep the VMs secure behind Guacamole.
 
 guacamole.properties is bundled with the docker image. within it are the open id [CIE Auth0 application settings](https://manage.auth0.com/dashboard/us/dev-nougy3g5/).
 
-there are two guacamole auth extensions also bundled. ORDER MATTERS! You want to keep openid extension loading BEFORE the mysql extension.
+## Authentication Extensions in Guacamole
+
+There are two guacamole auth extensions also bundled. ORDER MATTERS! You want to keep openid extension loading BEFORE the mysql extension.
 
 prod: https://remote.codinginenglish.com/guacamole
 
-# guac admin
+# Provisioning in Guacamole (Auth Admin)
 
-Used for permissioning. https://remote-admin.codinginenglish.com/guacamole
+You can add/remove users by accesing https://remote-admin.codinginenglish.com/guacamole.
 
-### Frontend Peculiarities
+# Frontend Peculiarities
 There is a known issue where using Guacamole viewer in an iframe causes loss of focus on the iframe. There is logic to get around this within the Guacamole `IFrame` instance, using a React `ref`.
