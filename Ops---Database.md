@@ -47,6 +47,8 @@ k exec -i <mysql-pod> -- mysql -uroot -p<mysql root password> < $REPO/guac/initd
 ```
 The output that produces may change faster than this documentation, so I'm leaving an initdb.sql script in the `guac/` directory. `$REPO` is whatever path the `codinginenglish` repo directory resides in.
 
+*WARNING*: This script will create a default guacadmin/guacadmin user, so you must change its password.
+
 4. Add the Guacamole user
 
 ```
