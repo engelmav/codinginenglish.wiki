@@ -8,7 +8,7 @@ helm install rocketchat stable/rocketchat --set mongodb.mongodbPassword=<passwor
 # Enable auth0
 
 In settings, search for `oauth`, and enter the following:
-``
+```
 Enabled = Yes
 URL = https://login.codinginenglish.com/
 Token Path = oauth/token
