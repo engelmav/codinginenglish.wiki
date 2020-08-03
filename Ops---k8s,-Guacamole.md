@@ -42,28 +42,3 @@ kubectl apply k8s/cie-ingress[-prod].yaml
 k get certificate.cert-manager.io --all-namespaces
 ```
 
-# Deploy Guacamole (remote desktop)
-
-Set up the Guacamole file.
-
-*WARNING*: Do not commit to git without encryption.
-
-```
-openid-authorization-endpoint=https://dev-nougy3g5.auth0.com/authorize
-openid-jwks-endpoint=https://dev-nougy3g5.auth0.com/.well-known/jwks.json
-openid-issuer=https://dev-nougy3g5.auth0.com/
-openid-redirect-uri=https://remote.codinginenglish.com/guacamole
-openid-client-id=<get from auth0>
-mysql-hostname=cie-db
-mysql-database=guacamole_db
-mysql-username=guacamole_user
-mysql-password=$GUAC_DB_PASSWD
-```
-
-where `$GUAC_DB_PASSWD` is defined in the Guacamole Database section of this guide.
-
-```
-k apply -f cie-deploy-guac[-prod].yaml 
-```
-
-Note: append `-prod` if deploying to prod. https://github.com/engelmav/codinginenglish/issues/17
