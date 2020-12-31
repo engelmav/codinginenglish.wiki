@@ -13,13 +13,18 @@ kubectl create secret generic regcred \
   --type=kubernetes.io/dockerconfigjson
 ```
 
-# Deploying/updating images
+# Building/Publishing Images
 
  ```bash
 sudo docker build -t <repo>/cie-api:latest && sudo docker push vengelmann/cie-api
 # or
 sudo docker build -t vengelmann/cie-web ./web/ && sudo docker push vengelmann/cie-web
 ```
+# Deploying Apps
+
+```
+```
+
 # k8s Loadbalancer, Ingress, TLS
 
 https://www.digitalocean.com/community/questions/cert-manager-does-not-issue-a-certificate
