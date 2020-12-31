@@ -16,7 +16,9 @@ kubectl create secret generic regcred \
 # Deploying/updating images
 
  ```bash
-docker build -t <repo>/cie-api:latest && docker push vengelmann/cie-api
+sudo docker build -t <repo>/cie-api:latest && sudo docker push vengelmann/cie-api
+# or
+sudo docker build -t vengelmann/cie-web ./web/ && sudo docker push vengelmann/cie-web
 ```
 # k8s Loadbalancer, Ingress, TLS
 
