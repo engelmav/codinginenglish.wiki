@@ -1,4 +1,11 @@
-# Deploy app tier
+# Docker Build API
+
+```
+sudo docker build -t vengelmann/cie-api ./api/ && sudo docker push vengelmann/cie-api
+```
+
+# Deploy API
+
 Ensure db credentials configured in k8s - see [here](https://github.com/engelmav/codinginenglish/wiki/Ops#cie-database)
 
 Deploy via kubectl:
