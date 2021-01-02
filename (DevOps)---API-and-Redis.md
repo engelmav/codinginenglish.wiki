@@ -13,14 +13,6 @@ Deploy via kubectl:
 ./deploy-api -e [prod|dev] | k apply -f -
 ```
 
-# Deploy redis
-
-via helm. https://bitnami.com/stack/redis/helm
-
-```
-helm install cie-redis bitnami/redis
-```
-
 # Dev environment
 
 ## Redis
