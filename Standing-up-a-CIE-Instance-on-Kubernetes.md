@@ -30,9 +30,11 @@ helm install  cert-manager jetstack/cert-manager --namespace cert-manager   --ve
 k apply -f $REPO_HOME/k8singress-nginx-controller/mandatory.yaml
 ```
 
-
-
-
-
+6. Deploy LoadBalancer
+```
+k apply -f $REPO_HOME/k8s/lb-ingress 
+```
+After deploying the LoadBalancer, keep checking for it to display its external address with 
+k get services --all-namespaces and look for column "EXTERNAL-IP." After it acquires its IP address, you will probably need to update the A record for codinginenglish.com at Gandi.net.
 
 
