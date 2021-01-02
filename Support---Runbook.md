@@ -17,3 +17,8 @@ try deleting pods,
 ```
 kubectl get pods | grep 'Terminating' | awk '{ print $1 }' | xargs kubectl delete pod --grace-period=0 --force
 ```
+
+Check Prod DB
+```
+kubectl exec --stdin --tty <db pod> -- /bin/bash
+```
