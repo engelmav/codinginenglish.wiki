@@ -8,4 +8,7 @@ kubectl create secret generic regcred \
 2. Database Credentials, Schema for API and Guac
 Follow Database Steps here: https://github.com/engelmav/codinginenglish/wiki/(DevOps)---Database
 
+3. Deploy Redis
+https://github.com/engelmav/codinginenglish/wiki/(DevOps)---API-and-Redis
+
 
