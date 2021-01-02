@@ -49,7 +49,7 @@ k describe clusterissuer letsencrypt-prod
 
 9. Deploy LoadBalancer
 ```
-k apply -f $REPO_HOME/k8s/lb-ingress 
+k apply -f $REPO_HOME/k8s/lb-ingress/cloud-generic.yaml
 ```
 After deploying the LoadBalancer, keep checking for it to display its external address with 
 k get services --all-namespaces and look for column "EXTERNAL-IP." After it acquires its IP address, you will probably need to update the A record for codinginenglish.com at Gandi.net.
