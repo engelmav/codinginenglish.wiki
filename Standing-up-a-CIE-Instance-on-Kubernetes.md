@@ -26,6 +26,10 @@ kubectl apply -f https://github.com/jetstack/cert-manager/releases/download/v1.1
 helm install  cert-manager jetstack/cert-manager --namespace cert-manager   --version v1.1.0
 ```
 
+```
+k apply -f $REPO_HOME/k8singress-nginx-controller/mandatory.yaml
+```
+
 
 
 
