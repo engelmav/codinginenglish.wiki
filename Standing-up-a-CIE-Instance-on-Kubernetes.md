@@ -34,7 +34,18 @@ k apply -f $REPO_HOME/k8s/ingress-nginx-controller/mandatory.yaml
 k apply -f$REPO_HOME/k8s/cie-ingress-prod.yaml 
 ```
 
-8. Deploy LoadBalancer
+8. Prod (Certificate) Cluster Issuer
+Modify $REPO_HOME/k8s/issuers/prod-issuer.yaml with a valid email address, such as vincent dot engelmann one at g mail dot com. Then apply it:
+```
+k apply -f $REPO_HOME/issuers/prod-issuer.yaml 
+```
+Ensure the issuance was successful by running
+```
+k describe clusterissuer letsencrypt-prod
+```
+`Status` should be `True`.
+
+9. Deploy LoadBalancer
 ```
 k apply -f $REPO_HOME/k8s/lb-ingress 
 ```
