@@ -10,5 +10,13 @@ Follow Database Steps here: https://github.com/engelmav/codinginenglish/wiki/(De
 
 3. Deploy Redis
 https://github.com/engelmav/codinginenglish/wiki/(DevOps)---API-and-Redis
+(*NOTE:* You will need to update the API component's Redis password, or change it to match)
+
+4. Deploy API
+https://github.com/engelmav/codinginenglish/wiki/(DevOps)---API-and-Redis#deploy-api
+
+4. Deploy Web
+
+
 
 
