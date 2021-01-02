@@ -18,6 +18,8 @@ https://github.com/engelmav/codinginenglish/wiki/(DevOps)---API-and-Redis#deploy
 4. Deploy WebApp
 https://github.com/engelmav/codinginenglish/wiki/(DevOps)-WebApp#deploy-cie-webapp
 
+Note - the rest of these steps are not in the best order. I went by vague memory and also this guide: https://cert-manager.io/docs/tutorials/acme/ingress/#step-6-configure-let-s-encrypt-issuer.
+
 5. Set up Cert Manager
 ```
 kubectl create namespace cert-manager
