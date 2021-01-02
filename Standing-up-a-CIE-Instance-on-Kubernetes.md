@@ -15,7 +15,10 @@ https://github.com/engelmav/codinginenglish/wiki/(DevOps)---API-and-Redis
 4. Deploy API
 https://github.com/engelmav/codinginenglish/wiki/(DevOps)---API-and-Redis#deploy-api
 
-4. Deploy Web
+4. Deploy WebApp
+https://github.com/engelmav/codinginenglish/wiki/(DevOps)-WebApp#deploy-cie-webapp
+
+5. Deploy Ingress
 
 
 
