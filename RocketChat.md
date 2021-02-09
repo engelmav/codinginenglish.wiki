@@ -4,7 +4,7 @@ When pointed to the DigitalOcean cluster,
 ```
 helm install rocketchat stable/rocketchat --set mongodb.mongodbPassword=<password>,mongodb.mongodbRootPassword=<password>
 ```
-You may need to wait a few minutes before trying to access this. Refer to the ingress manifest for the external URL of Rocketchat.
+You may need to wait a few minutes before trying to access this. Refer to the ingress manifest for the external URL of RocketChat.
 
 # Enable auth0
 
