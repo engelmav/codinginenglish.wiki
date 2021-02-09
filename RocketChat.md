@@ -32,3 +32,6 @@ Username field = nickname
 Name field = name
 Avatar field = picture
 ```
+
+General -> Site URL: set to ingress subdomain (e.g. https://somechat.codinginenglish...)
+General -> Document Domain: set to codinginenglish.com (e.g. https://somechat.codinginenglish...)
