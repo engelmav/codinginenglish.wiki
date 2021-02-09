@@ -10,7 +10,11 @@ You may need to wait a few minutes before trying to access this. Refer to the in
 
 # Enable auth0
 
-In settings, search for `oauth`, and enter the following:
+In settings, search for `oauth`.
+
+Click the button "Add custom oauth" on the top right.
+
+Enter the below fields. Notice the change in the forward slashes at the beginning and end of the URL and URIs.
 ```
 Enabled = Yes
 URL = https://login.codinginenglish.com/
