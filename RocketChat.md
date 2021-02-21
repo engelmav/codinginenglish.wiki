@@ -35,6 +35,8 @@ Avatar field = picture
 
 Configuration
 
-General -> Site URL: set to ingress subdomain (e.g. https://somechat.codinginenglish...)
-General -> Document Domain: set to codinginenglish.com (e.g. https://somechat.codinginenglish...)
-General -> Disable "Restrict access inside any Iframe"
+1. General -> Site URL: set to ingress subdomain (e.g. https://somechat.codinginenglish...)
+
+2. General -> Document Domain: set to codinginenglish.com (e.g. https://somechat.codinginenglish...)
+
+3. General -> Disable "Restrict access inside any Iframe"
