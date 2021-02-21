@@ -33,7 +33,7 @@ Name field = name
 Avatar field = picture
 ```
 
-Configuration
+# Configuration
 
 1. General -> Site URL: set to ingress subdomain (e.g. https://somechat.codinginenglish...)
 
