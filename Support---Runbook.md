@@ -17,9 +17,7 @@ try deleting pods,
 ```
 kubectl get pods | grep 'Terminating' | awk '{ print $1 }' | xargs kubectl delete pod --grace-period=0 --force
 
-# Can't connect to Redis in local dev. Getting WRONGPASS
 
-Ensure you are pointing to the DO K8s context before port forwarding.
 ```
 
 # Check Prod DB
@@ -32,3 +30,7 @@ kubectl exec --stdin --tty <db pod> -- /bin/bash
     kubectl port-forward --namespace default svc/cie-redis-master 6379:6379 &
     redis-cli -h 127.0.0.1 -p 6379 -a $REDIS_PASSWORD
 ```
+
+# Can't connect to Redis in local dev. Getting WRONGPASS
+
+Ensure you are pointing to the DO K8s context before port forwarding
