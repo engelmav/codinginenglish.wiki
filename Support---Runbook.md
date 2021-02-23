@@ -16,6 +16,10 @@ try deleting pods,
 
 ```
 kubectl get pods | grep 'Terminating' | awk '{ print $1 }' | xargs kubectl delete pod --grace-period=0 --force
+
+# Can't connect to Redis in local dev. Getting WRONGPASS
+
+Ensure you are pointing to the DO K8s context before port forwarding.
 ```
 
 # Check Prod DB
