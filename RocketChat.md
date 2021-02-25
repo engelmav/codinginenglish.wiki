@@ -26,6 +26,8 @@ Login Style = Popup
 Scope = openid profile email
 ```
 
+Then get the OAuth ID and Secret from the secret store and add them to the respective fields.
+
 And in the "My settings" section:
 ```
 Username field = nickname
