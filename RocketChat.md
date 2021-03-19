@@ -12,7 +12,7 @@ You may need to wait a few minutes before trying to access this. Refer to the in
 
 In settings, search for `oauth`.
 
-Click the button "Add custom oauth" on the top right.
+Click the button "Add custom oauth" on the top right. *** Note: the name you give to this custom OAuth entry will need to be provided in the callbacks list in Auth0, e.g. `https://chat.codinginenglish.com/_oauth/cieauth0` - if you name it `cieauth0` in the custom oauth section, that's what you need to have in the callbacks list in Auth0 -> Applications -> Settings -> Allowed Callback URLs ***
 
 Enter the below fields. Notice the change in the forward slashes at the beginning and end of the URL and URIs.
 ```
