@@ -11,4 +11,10 @@
 
 Assert that you receive the "Purchase was successful!" message.
 
-Assert that you receive an email to the email address you specified. Make sure it has a link in it for account creation.
+Assert that you receive an email to the email address you specified. Make sure it has a link in it for account creation. It should look like this:
+
+```
+Please create your account as soon as possible by clicking the below link:
+
+https://login.codinginenglish.com/u/reset-password?ticket=<some string of characters#
+```
