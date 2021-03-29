@@ -18,3 +18,5 @@ Please create your account as soon as possible by clicking the below link:
 
 https://login.codinginenglish.com/u/reset-password?ticket=<some string of characters#
 ```
+
+7. Click on the link in the email and set the password.
