@@ -4,7 +4,7 @@ We use Rocketchat for chat. https://meta.wikimedia.org/wiki/Research_on_open_sou
 
 # Installation
 
-WARNING: RocketChat may leave the admin portal open to the outside world before you lock it down. Disable http routing to the `chat` subdomain before continuing.
+WARNING: RocketChat may leave its admin portal open to the outside world before you lock it down. Disable http routing to the `chat` subdomain before continuing.
 
 When pointed to the DigitalOcean cluster,
 ```
