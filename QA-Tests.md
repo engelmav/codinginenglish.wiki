@@ -20,3 +20,7 @@ https://login.codinginenglish.com/u/reset-password?ticket=<some string of charac
 ```
 
 7. Click on the link in the email and set the password.
+8. Click on "back to sites"
+9. Login with your password.
+10. Go to "My Dashboard"
+11. Assert that you have the class that you purchased
