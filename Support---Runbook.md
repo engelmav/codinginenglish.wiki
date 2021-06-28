@@ -18,6 +18,13 @@ try deleting pods,
 kubectl get pods | grep 'Terminating' | awk '{ print $1 }' | xargs kubectl delete pod --grace-period=0 --force
 
 
+# k8s resources and their verbs
+In other words, things that you can permission for.
+```
+kubectl api-resources -o wide
+```
+
+
 ```
 
 # Check Prod DB
