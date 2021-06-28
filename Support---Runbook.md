@@ -25,8 +25,6 @@ kubectl api-resources -o wide
 ```
 
 
-```
-
 # Check Prod DB
 ```
 kubectl exec --stdin --tty <db pod> -- /bin/bash
