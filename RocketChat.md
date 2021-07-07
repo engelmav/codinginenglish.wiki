@@ -8,7 +8,7 @@ WARNING: RocketChat may leave its admin portal open to the outside world before 
 
 When pointed to the DigitalOcean cluster,
 ```
-helm install rocketchat stable/rocketchat --set mongodb.mongodbPassword=<password>,mongodb.mongodbRootPassword=<password>
+helm install rocketchat stable/rocketchat -f $CIE_REPO/k8s/rocketchat_helm_values.yaml --set mongodb.mongodbPassword=<password>,mongodb.mongodbRootPassword=<password>
 ```
 You may need to wait a few minutes before trying to access this. Refer to the ingress manifest for the external URL of RocketChat.
 
