@@ -43,3 +43,9 @@ You can add/remove users by accesing https://remote-admin.codinginenglish.com/gu
 
 # Frontend Peculiarities
 There is a known issue where using Guacamole viewer in an iframe causes loss of focus on the iframe. There is logic to get around this within the Guacamole `IFrame` instance, using a React `ref`.
+
+# Reset guacadmin password
+
+```
+update guacamole_user set password_salt = @salt, password_hash = UNHEX(SHA2(CONCAT('<PASSWORD>', HEX(@salt)), 256)) where entity_id = <ENTITY_ID>;
+```
