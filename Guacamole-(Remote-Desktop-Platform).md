@@ -47,5 +47,6 @@ There is a known issue where using Guacamole viewer in an iframe causes loss of 
 # Reset guacadmin password
 
 ```
+SET @salt = UNHEX(SHA2(UUID(), 256));
 update guacamole_user set password_salt = @salt, password_hash = UNHEX(SHA2(CONCAT('<PASSWORD>', HEX(@salt)), 256)) where entity_id = <ENTITY_ID>;
 ```
