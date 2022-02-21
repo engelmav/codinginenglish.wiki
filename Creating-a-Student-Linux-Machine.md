@@ -143,7 +143,7 @@ $ sudo systemctl daemon-reload
 $ sudo systemctl enable vncserver@1.service
 ```
 Then, start service with:
-```
+```http://launchpadlibrarian.net/494460182/xfwm4_4.14.5-1_amd64.deb
 $ sudo systemctl start vncserver@1.service
 ```
 
@@ -222,7 +222,7 @@ network:
             set-name: ens3
 ```
 Also make sure this `/etc/cloud/cloud.cfg.d/99-digitalocean.cfg` is present and contains a current config (verify with a DO-specific image).
-```
+
 
 # Fix Windows (Missing close box, maximize, etc.)
 
