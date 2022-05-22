@@ -28,4 +28,9 @@ APP VERSION: 4.0.1** Please be patient while the chart is being deployed **
   echo Username: user
   echo Password: $(kubectl get secret --namespace default moodle -o jsonpath="{.data.moodle-password}" | base64 --decode)
 
+To port forward until we can figure out how to make lb work in k3d,
+```
+k port-forward deployment/moodle 8080:8080
+```
+
 
