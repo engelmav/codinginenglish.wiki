@@ -223,4 +223,5 @@ Install newer xfwm4: http://launchpadlibrarian.net/494460182/xfwm4_4.14.5-1_amd6
 
 # x11vnc option
 
+in DO console, run `sudo apt install xubuntu-desktop`
 run `x11vnc -forever`
