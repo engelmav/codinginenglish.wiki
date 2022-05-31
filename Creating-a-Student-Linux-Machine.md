@@ -221,4 +221,6 @@ Also make sure this `/etc/cloud/cloud.cfg.d/99-digitalocean.cfg` is present and 
 
 Install newer xfwm4: http://launchpadlibrarian.net/494460182/xfwm4_4.14.5-1_amd64.deb
 
+# x11vnc option
 
+run `x11vnc -forever`
