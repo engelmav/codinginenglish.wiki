@@ -1,5 +1,11 @@
 # Kubernetes Development Setup
 
+If using k3d, 
+
+```
+k3d cluster start cie-local
+```
+
 If using microk8s, and you want to use kubectl,
 ```
 microk8s.kubectl config view --raw > $HOME/.kube/microk8s.config
