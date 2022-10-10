@@ -1,10 +1,12 @@
 # Database Setup
 1. Setup Secrets
 ```
+CIE_DB_PASSWORD=<your chosen password>
+CIE_DB_ROOT_PASSWORD=<your chosen root password>
 kubectl create secret generic cie-db-user-creds \
       --from-literal=MYSQL_USER=appuser \
-      --from-literal=MYSQL_PASSWORD=<your cie instance app passwd here> \
-      --from-literal=MYSQL_ROOT_PASSWORD=<your cie instance root db passwd>
+      --from-literal=MYSQL_PASSWORD=$CIE_DB_PASSWORD \
+      --from-literal=MYSQL_ROOT_PASSWORD=$CIE_DB_ROOT_PASSWORD
 ```
 2. Deploy MySQL
 ```
