@@ -3,7 +3,8 @@
 If using k3d, 
 
 ```
-k3d cluster start cie-local
+mkdir ~/cie-data
+k3d cluster create cie-local --volume ~/cie_data:/data
 ```
 
 If using microk8s, and you want to use kubectl,
