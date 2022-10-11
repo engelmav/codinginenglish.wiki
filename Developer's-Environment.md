@@ -4,7 +4,10 @@ If using k3d,
 
 ```
 mkdir ~/cie-data
-k3d cluster create cie-local --volume ~/cie_data:/data
+k3d cluster create cie-local --volume ~/cie_data:/data --api-port 6550 -p "8081:80@loadbalancer"
+kubectl apply -f k3d-loadbalancer.yaml
+<secrets creation>
+kubectl apply -f $REPO/k8s/database/cie-deploy-db.yaml
 ```
 
 If using microk8s, and you want to use kubectl,
