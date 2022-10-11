@@ -8,6 +8,7 @@ k3d cluster create cie-local --volume ~/cie_data:/data --api-port 6550 -p "8081:
 kubectl apply -f $REPO/k8s/k3d-loadbalancer.yaml
 <secrets creation>
 kubectl apply -f $REPO/k8s/database/cie-deploy-db.yaml
+mysql -uappuser -h 172.20.0.2 -p -P33060
 ```
 
 If using microk8s, and you want to use kubectl,
