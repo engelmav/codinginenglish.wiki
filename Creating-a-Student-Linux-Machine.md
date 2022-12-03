@@ -11,7 +11,6 @@ sudo systemctl status xrdp (assert up)
 ```
 
 ```
-adduser student
 sudo adduser student
 usermod -a -G tsusers student
 sudo adduser student sudo
